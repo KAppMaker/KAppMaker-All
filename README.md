@@ -1,3 +1,7 @@
+> **KAppMaker app template.** This is the Kotlin Multiplatform template the [KAppMaker CLI](https://github.com/KAppMaker/KAppMaker-CLI)
+> starts every new app from: `kappmaker create <AppName>` pulls a fresh copy of it each time. App Army
+> ([kappmaker.com](https://kappmaker.com)) builds on it too. The rest of this page is the upstream starter kit's README.
+
 # Koko — KMPStarterKit
 
 **Koko** is the KMP contest starter kit — a Kotlin Multiplatform + Compose Multiplatform boilerplate for building Android and iOS apps with a shared codebase.

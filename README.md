@@ -87,17 +87,17 @@ For more details, visit the [full documentation](https://kotlinfoundation.org/km
 
 ## Tech Stack
 
-- **Language**: Kotlin 2.3.20
-- **UI**: Compose Multiplatform 1.10.0
+- **Language**: Kotlin 2.4.10
+- **UI**: Compose Multiplatform 1.11.1
 - **Platforms**: Android, iOS, Web (WASM), JVM Desktop
-- **DI**: Koin 4.2.0-beta2
-- **Networking**: Ktor 3.3.1
-- **Database**: Room 3.0.0-alpha01 (KMP — Android, iOS, JVM, wasmJs via OPFS)
-- **Preferences**: DataStore 1.3.0-alpha09 (all targets, incl. js/wasmJs)
-- **Permissions**: Calf 0.12.0
+- **DI**: Koin 4.2.2
+- **Networking**: Ktor 3.5.2
+- **Database**: Room 3.0.1 (KMP: Android, iOS, JVM, wasmJs via OPFS)
+- **Preferences**: DataStore 1.3.0-alpha10 (all targets, incl. js/wasmJs)
+- **Permissions**: Calf 0.13.0
 - **Auth**: Firebase Authentication
 - **Subscriptions**: Adapty (default) / RevenueCat (switchable)
-- **Quality**: Spotless 8.4.0 + ktlint 1.7.1, Roborazzi 1.60.0 + ComposablePreviewScanner 0.9.0 (screenshot tests)
+- **Quality**: Spotless 8.10.0 + ktlint 1.8.0, Roborazzi 1.72.0 + ComposablePreviewScanner 0.9.3 (screenshot tests)
 
 
 | Project | Details |
